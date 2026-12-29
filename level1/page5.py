@@ -1,0 +1,10 @@
+city1="kakinada"
+city2="hyderabad"
+city3="warangal"
+city4="vizag"
+city5="kurnool"
+print(city1)
+print(city2)
+print(city3)
+print(city4)
+print(city5)
